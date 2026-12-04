@@ -590,22 +590,10 @@
     "kind": "engine"
   },
   "kantviator.368g-darkmod": {
-    "kind": "touring",
-    "tags": [
-      "zontes",
-      "368g",
-      "dark",
-      "obd"
-    ]
+    "kind": "touring"
   },
   "kantviator.368g-daylight": {
-    "kind": "touring",
-    "tags": [
-      "zontes",
-      "368g",
-      "map",
-      "obd"
-    ]
+    "kind": "touring"
   },
   "aman.midnight": {
     "kind": "ride"

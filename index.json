@@ -17,7 +17,7 @@
     "tagline": "让你骑过的路再飞一次：任意行程的 3D 影片，并配有专为它谱写的配乐。",
     "image": "modules/motohub-flyby/card.webp",
     "accent": "#FFB23F",
-    "contractVersion": 28,
+    "contractVersion": 37,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
