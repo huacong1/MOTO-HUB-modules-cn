@@ -739,12 +739,12 @@
       "name": "368G DarkMod",
       "author": "KantViator",
       "description": "Native 368G Dark Dash with an OBD page.",
-      "version": "2",
+      "version": "3",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -819,13 +819,14 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.82"
+        "app": "0.1.85"
       },
       "usesObd": true,
       "madeWith": "dash",
       "elements": [
         "container.group",
         "container.panel",
+        "decor.rect",
         "decor.text",
         "map.rider",
         "signal.bar",
@@ -839,25 +840,26 @@
         "touch.rail",
         "widget.altitude",
         "widget.battery",
+        "widget.lean_angle",
         "widget.sun_daylight"
       ],
       "path": "dashboards/files/kantviator.368g-darkmod.mhd",
-      "sha256": "cc36fc0fe72068bc05f4db94173af271949f1fcb8bb9d063c3e5102cba307026",
-      "bytes": 77422,
+      "sha256": "71f14d47574f15cde4398fc6bc4385a7132270c653275f1b85f7169c3e2c075c",
+      "bytes": 79870,
       "preview": "dashboards/previews/kantviator.368g-darkmod.png",
-      "previewSha256": "86dd5f87b61bcbce2f469d8905eea1354d2c141ce1eee6a066c024d70193592d"
+      "previewSha256": "4b3c7de53f99696853ec699504dd1cce2573a932e78fab79ee3fbe344a72b821"
     },
     {
       "id": "kantviator.368g-daylight",
       "name": "368G DayLight",
       "author": "KantViator",
       "description": "Native 368G Daylight Dash with an OBD page.",
-      "version": "2",
+      "version": "3",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-03",
+      "updated": "2026-12-06",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -932,13 +934,14 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.82"
+        "app": "0.1.85"
       },
       "usesObd": true,
       "madeWith": "dash",
       "elements": [
         "container.group",
         "container.panel",
+        "decor.rect",
         "decor.text",
         "map.rider",
         "signal.bar",
@@ -952,13 +955,14 @@
         "touch.rail",
         "widget.altitude",
         "widget.battery",
+        "widget.lean_angle",
         "widget.sun_daylight"
       ],
       "path": "dashboards/files/kantviator.368g-daylight.mhd",
-      "sha256": "75a64192d2ead7245e5f2e21ce3c9643c47838138c0145b38f3c0f1af7332bd1",
-      "bytes": 75144,
+      "sha256": "720acc24e42772042d93014b39d01e563949cd75ebf6f027f0a7af9765487d3d",
+      "bytes": 78344,
       "preview": "dashboards/previews/kantviator.368g-daylight.png",
-      "previewSha256": "7a3beb6ba23c670cc6fb491a0567b8d2040ef4f5d54c933827a379647c0dac55"
+      "previewSha256": "00734091549452678cfa96219ceb832404aef64e0f282ead0dd76d767dea1d43"
     },
     {
       "id": "moto-hub-studio.map-widgets",
@@ -1041,6 +1045,120 @@
       "bytes": 28607,
       "preview": "dashboards/previews/moto-hub-studio.map-widgets.png",
       "previewSha256": "ef32a95c59fd751fce1c04c4a030f8ed084372148f2ce08787341f8816a461e2"
+    },
+    {
+      "id": "vincenzo.703-shogun",
+      "name": "703 Shogun",
+      "author": "Vincenzo",
+      "description": "TEST dashboard for @shogun for the ZONTES 703F",
+      "version": "1",
+      "kind": "engine",
+      "tags": [
+        "zontes",
+        "703f",
+        "obd",
+        "wide"
+      ],
+      "featured": false,
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.85"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "signal.gear",
+        "signal.lamp",
+        "signal.revStrip",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.lean_angle"
+      ],
+      "path": "dashboards/files/vincenzo.703-shogun.mhd",
+      "sha256": "6ccc25085d04511cef7d1a656ce33a3215171050b1cef8dda847d636b0e0700a",
+      "bytes": 45506,
+      "preview": "dashboards/previews/vincenzo.703-shogun.png",
+      "previewSha256": "49d495d1103b6be07641fe49d79b0c7a32c68586996f209e7b11e6e3e50fb83e"
     },
     {
       "id": "moto-hub-studio.aa-dial-drive",
@@ -3643,6 +3761,125 @@
       "previewSha256": "868436179488aa4fecdcb575f22b790deffae1d0941bc2acca8b6b2470d34a01"
     },
     {
+      "id": "vincenzo.mh-gui-adv",
+      "name": "MH GUI - ADV",
+      "author": "Vincenzo",
+      "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.drawer",
+        "container.group",
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "map.app",
+        "map.camera",
+        "map.maplibre",
+        "scene.obd.classic",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.appGrid",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "touch.rail",
+        "widget.riderPanel",
+        "widget.trip_metrics"
+      ],
+      "path": "dashboards/files/vincenzo.mh-gui-adv.mhd",
+      "sha256": "4fc77ce3a7e5a673fbca6a2d20c37b32609d675781cde907735838b7db86a782",
+      "bytes": 139318,
+      "preview": "dashboards/previews/vincenzo.mh-gui-adv.png",
+      "previewSha256": "6e750d1b00b6496ff2693024fe787b40c8951bf5ad3f8049bd9f12c035795888"
+    },
+    {
       "id": "eduven97.midnight",
       "name": "Midnight",
       "author": "Eduven97",
@@ -3751,6 +3988,118 @@
       "bytes": 57995,
       "preview": "dashboards/previews/eduven97.midnight.png",
       "previewSha256": "2cd6b69378cc8e46be9d1a7c16d0ee2c20f8575808eeec0e4d5629cee212799f"
+    },
+    {
+      "id": "notisz.midnight",
+      "name": "Midnight (Notisz version)",
+      "author": "Notisz",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": false,
+      "madeWith": "dash",
+      "elements": [
+        "container.drawer",
+        "container.panel",
+        "decor.text",
+        "map.rider",
+        "signal.arc",
+        "signal.bar",
+        "signal.sparkline",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.appGrid",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "touch.rail"
+      ],
+      "path": "dashboards/files/notisz.midnight.mhd",
+      "sha256": "5ceda16f115dd3cc3094a6ac9fbbb104c25cab246b8eb279164c808435466c68",
+      "bytes": 56099,
+      "preview": "dashboards/previews/notisz.midnight.png",
+      "previewSha256": "2594108d7d3ff3af3a8a21f002646d8714f1c8626348a5f76360aa5d438d17f1"
     },
     {
       "id": "aman.midnight",

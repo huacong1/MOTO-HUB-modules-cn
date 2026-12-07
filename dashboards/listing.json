@@ -597,5 +597,20 @@
   },
   "aman.midnight": {
     "kind": "ride"
+  },
+  "vincenzo.703-shogun": {
+    "kind": "engine",
+    "tags": [
+      "zontes",
+      "703f",
+      "obd",
+      "wide"
+    ]
+  },
+  "notisz.midnight": {
+    "kind": "touring"
+  },
+  "vincenzo.mh-gui-adv": {
+    "kind": "touring"
   }
 }
