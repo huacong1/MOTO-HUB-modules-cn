@@ -739,12 +739,12 @@
       "name": "368G DarkMod",
       "author": "KantViator",
       "description": "Native 368G Dark Dash with an OBD page.",
-      "version": "3",
+      "version": "4",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-06",
+      "updated": "2026-12-09",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -819,7 +819,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.85"
+        "app": "0.1.87"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -832,7 +832,6 @@
         "signal.bar",
         "signal.lamp",
         "signal.text",
-        "signal.trend",
         "signal.value",
         "signal.weatherIcon",
         "touch.button",
@@ -840,12 +839,11 @@
         "touch.rail",
         "widget.altitude",
         "widget.battery",
-        "widget.lean_angle",
-        "widget.sun_daylight"
+        "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-darkmod.mhd",
-      "sha256": "71f14d47574f15cde4398fc6bc4385a7132270c653275f1b85f7169c3e2c075c",
-      "bytes": 79870,
+      "sha256": "75133e90daab9dc41671a220c1856d98f3050ddc316926bf054eebd340aa9823",
+      "bytes": 92844,
       "preview": "dashboards/previews/kantviator.368g-darkmod.png",
       "previewSha256": "4b3c7de53f99696853ec699504dd1cce2573a932e78fab79ee3fbe344a72b821"
     },
@@ -854,12 +852,12 @@
       "name": "368G DayLight",
       "author": "KantViator",
       "description": "Native 368G Daylight Dash with an OBD page.",
-      "version": "3",
+      "version": "4",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-06",
+      "updated": "2026-12-09",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -934,7 +932,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.85"
+        "app": "0.1.87"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -947,7 +945,6 @@
         "signal.bar",
         "signal.lamp",
         "signal.text",
-        "signal.trend",
         "signal.value",
         "signal.weatherIcon",
         "touch.button",
@@ -955,12 +952,11 @@
         "touch.rail",
         "widget.altitude",
         "widget.battery",
-        "widget.lean_angle",
-        "widget.sun_daylight"
+        "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-daylight.mhd",
-      "sha256": "720acc24e42772042d93014b39d01e563949cd75ebf6f027f0a7af9765487d3d",
-      "bytes": 78344,
+      "sha256": "ecdb9c192d53c5a2e091a0b0e15411c77b4289708c0e7819aa8ed4ada853216c",
+      "bytes": 90322,
       "preview": "dashboards/previews/kantviator.368g-daylight.png",
       "previewSha256": "00734091549452678cfa96219ceb832404aef64e0f282ead0dd76d767dea1d43"
     },
@@ -2781,6 +2777,116 @@
       "bytes": 23443,
       "preview": "dashboards/previews/moto-hub-studio.danny-dash-aa.png",
       "previewSha256": "ec1e893490e2db38914f0d41f91d58b65220397d7892d427719e47139eb51630"
+    },
+    {
+      "id": "itsevanshere.daytime-ride-w-paddock",
+      "name": "DayTime Ride w/Paddock",
+      "author": "itsEVANShere",
+      "description": "",
+      "version": "1",
+      "kind": "ride",
+      "tags": [
+        "800x608"
+      ],
+      "featured": false,
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.85"
+      },
+      "usesObd": false,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "map.rider",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.lean_angle"
+      ],
+      "path": "dashboards/files/itsevanshere.daytime-ride-w-paddock.mhd",
+      "sha256": "3a63400cac0f7913a78704945f963b3135e3d5efe40ade86df9084e18ca36209",
+      "bytes": 64510,
+      "preview": "dashboards/previews/itsevanshere.daytime-ride-w-paddock.png",
+      "previewSha256": "04f82f0c862a0dbdeea3f2c52d8d1d4d06a684da20722ad1bda65a298c0f4e7b"
     },
     {
       "id": "vincenzo.dial-drive",
@@ -6303,6 +6409,111 @@
       "bytes": 42621,
       "preview": "dashboards/previews/moto-hub-studio.twin-arc.png",
       "previewSha256": "a519e21ffa00b55f1f96aba72606eecc201ef4ba9c8912f4cf19ac6010258425"
+    },
+    {
+      "id": "vincenzo.vintage",
+      "name": "Vintage",
+      "author": "Vincenzo",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.rider",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/vincenzo.vintage.mhd",
+      "sha256": "c19e5e66dd9ec2d98a6bfe44adc29d1415638a8980d80e40a617252290850e52",
+      "bytes": 102402,
+      "preview": "dashboards/previews/vincenzo.vintage.png",
+      "previewSha256": "3107503a91db6206e1cd13bd55d5b1e72580d93e26120e0393655e6378ae9825"
     },
     {
       "id": "moto-hub-studio.pov-windscreen",
