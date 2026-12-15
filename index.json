@@ -6,7 +6,7 @@
     "tagline": "在摩托车屏幕上使用 Android Auto：地图、音乐和通话。",
     "image": "modules/android-auto/card.webp",
     "accent": "#5BA8F0",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -17,7 +17,7 @@
     "tagline": "让你骑过的路再飞一次：任意行程的 3D 影片，并配有专为它谱写的配乐。",
     "image": "modules/motohub-flyby/card.webp",
     "accent": "#FFB23F",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -28,7 +28,7 @@
     "tagline": "还没骑过的路：横跨欧洲的精选「体验」，模拟成 Flyby 影片。",
     "accent": "#7FD17A",
     "image": "modules/flyby-route-simulator/card.webp",
-    "contractVersion": 22,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -39,7 +39,7 @@
     "tagline": "把 Wi-Fi 行车记录仪装进 App，也显示在仪表盘的地图面板上。",
     "accent": "#E8665C",
     "image": "modules/dashcam/card.webp",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -50,7 +50,7 @@
     "tagline": "把行程记录在你自己的 Dawarich 服务器上，骑行时自动记录。",
     "accent": "#4FB3BF",
     "image": "modules/dawarich/card.webp",
-    "contractVersion": 27,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -61,7 +61,7 @@
     "tagline": "你的 Immich 照片会出现在导航地图上拍摄它的位置。",
     "accent": "#4250AF",
     "image": "modules/immich/card.webp",
-    "contractVersion": 37,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -72,7 +72,7 @@
     "tagline": "在导航地图上显示实时路况、地点和限速。",
     "image": "modules/tomtom/card.webp",
     "accent": "#FF6B5B",
-    "contractVersion": 32,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -83,7 +83,7 @@
     "tagline": "在 3D POV 和导航地图上使用 Mapbox Standard。",
     "image": "modules/mapopt/card.webp",
     "accent": "#4264FB",
-    "contractVersion": 36,
+    "contractVersion": 42,
     "owner": "huacong1",
     "repository": "MOTO-HUB-modules-cn"
   },
@@ -105,7 +105,7 @@
     "tagline": "Group rides with your friends, open source.",
     "image": "modules/paddock/card.webp",
     "accent": "#FF7A1A",
-    "contractVersion": 39,
+    "contractVersion": 42,
     "owner": "vincenzobpt",
     "repository": "MOTO-HUB-modules"
   },

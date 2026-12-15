@@ -739,12 +739,12 @@
       "name": "368G DarkMod",
       "author": "KantViator",
       "description": "Native 368G Dark Dash with an OBD page.",
-      "version": "4",
+      "version": "5",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -826,6 +826,7 @@
       "elements": [
         "container.group",
         "container.panel",
+        "decor.image",
         "decor.rect",
         "decor.text",
         "map.rider",
@@ -842,22 +843,22 @@
         "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-darkmod.mhd",
-      "sha256": "75133e90daab9dc41671a220c1856d98f3050ddc316926bf054eebd340aa9823",
-      "bytes": 92844,
+      "sha256": "b03defdbef698b0c07e310dc6677fbb7029c1c94e40479f4d96f84dcc0de6639",
+      "bytes": 134288,
       "preview": "dashboards/previews/kantviator.368g-darkmod.png",
-      "previewSha256": "4b3c7de53f99696853ec699504dd1cce2573a932e78fab79ee3fbe344a72b821"
+      "previewSha256": "63d64091e9f0f1f8a79c3038569894957c6eb517d59862c4939c9b0138cfd1f0"
     },
     {
       "id": "kantviator.368g-daylight",
       "name": "368G DayLight",
       "author": "KantViator",
       "description": "Native 368G Daylight Dash with an OBD page.",
-      "version": "4",
+      "version": "5",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-01",
-      "updated": "2026-12-09",
+      "updated": "2026-12-15",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -939,6 +940,7 @@
       "elements": [
         "container.group",
         "container.panel",
+        "decor.image",
         "decor.rect",
         "decor.text",
         "map.rider",
@@ -955,10 +957,10 @@
         "widget.lean_angle"
       ],
       "path": "dashboards/files/kantviator.368g-daylight.mhd",
-      "sha256": "ecdb9c192d53c5a2e091a0b0e15411c77b4289708c0e7819aa8ed4ada853216c",
-      "bytes": 90322,
+      "sha256": "3442532938cff17b21275745fbbc1153bf0633aa7bb030ca198defe544070ded",
+      "bytes": 129758,
       "preview": "dashboards/previews/kantviator.368g-daylight.png",
-      "previewSha256": "00734091549452678cfa96219ceb832404aef64e0f282ead0dd76d767dea1d43"
+      "previewSha256": "f2b0ba68f0e5cee17f17ae1d57d26cad8b6de3053095f69e23e29a58ebc6a20e"
     },
     {
       "id": "moto-hub-studio.map-widgets",
@@ -2326,6 +2328,550 @@
       "previewSha256": "4f43620421968327451781d9843417e99d1e5dfc257121a69947ad80d8457423"
     },
     {
+      "id": "blackrockfox.brf-bloody-hell",
+      "name": "BRF - BLOODY HELL",
+      "author": "blackrockfox",
+      "description": "2400 * 1080",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-bloody-hell.mhd",
+      "sha256": "9b454b8c9f9b600979ba83c958ed145e5727529c48a5dfad80f00f3d2dbe651d",
+      "bytes": 38738,
+      "preview": "dashboards/previews/blackrockfox.brf-bloody-hell.png",
+      "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
+    },
+    {
+      "id": "blackrockfox.brf-leather-tan",
+      "name": "BRF - LEATHER TAN",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-leather-tan.mhd",
+      "sha256": "9e81161787e56e2dc259e372c928f85b693550129b898048861e3cb59deddce0",
+      "bytes": 303427,
+      "preview": "dashboards/previews/blackrockfox.brf-leather-tan.png",
+      "previewSha256": "aaa43dd4de5c6c607358ac4cc4741d4c4fdef28946dcba1de050492fa9eb1058"
+    },
+    {
+      "id": "blackrockfox.brf-leather-tan-yo-hide",
+      "name": "BRF - LEATHER TAN YO HIDE",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.89"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-leather-tan-yo-hide.mhd",
+      "sha256": "0e29f5cc2a5fa03c3b5f373b4ea536da494d4f5c8b5129bde157d591d2209458",
+      "bytes": 303460,
+      "preview": "dashboards/previews/blackrockfox.brf-leather-tan-yo-hide.png",
+      "previewSha256": "aaa43dd4de5c6c607358ac4cc4741d4c4fdef28946dcba1de050492fa9eb1058"
+    },
+    {
+      "id": "blackrockfox.brf-main-dials-info-cyanide",
+      "name": "BRF - MAIN DIALS INFO - CYANIDE",
+      "author": "blackrockfox",
+      "description": "2400 x 1080",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.ellipse",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "signal.weatherIcon",
+        "touch.button",
+        "touch.mediaCard",
+        "touch.quickSettings",
+        "widget.battery"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-main-dials-info-cyanide.mhd",
+      "sha256": "42fec69d89e04c454b4283f8883b4108b17196b572ddabec07e3a63f56c02e98",
+      "bytes": 62258,
+      "preview": "dashboards/previews/blackrockfox.brf-main-dials-info-cyanide.png",
+      "previewSha256": "8269deb9181b6723fcfe77c0d280fd73cc489197dbbf49df617704d7ca43b510"
+    },
+    {
+      "id": "blackrockfox.brf-mandarini-dark",
+      "name": "BRF - MANDARINI DARK",
+      "author": "blackrockfox",
+      "description": "",
+      "version": "1",
+      "kind": "touring",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.72"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard",
+        "widget.battery",
+        "widget.navigation",
+        "widget.weather"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-mandarini-dark.mhd",
+      "sha256": "468dc4d3fcc04863f48efbea0dfa7f915e008be843fcc0be12ce03871ee00746",
+      "bytes": 65630,
+      "preview": "dashboards/previews/blackrockfox.brf-mandarini-dark.png",
+      "previewSha256": "4aa9cd7bd0c106dd3917722b13180355610c263665e4aa09520dc81ae50a0335"
+    },
+    {
       "id": "blackrockfox1.brf-sga52-loadsa-info-26-12-10-1-7-spearmint-octa",
       "name": "BRF - SGA52 - LOADSA INFO - 26-12-10 1.7 SPEARMINT OCTA",
       "author": "blackrockfox1",
@@ -2544,6 +3090,218 @@
       "bytes": 181315,
       "preview": "dashboards/previews/blackrockfox.brf-sga52-speedometer-old-school-v1-0.png",
       "previewSha256": "23e6e211b54af6de951f28c75f9a23d5bd4ca3eeb23b07d3f908e57a2d7066dd"
+    },
+    {
+      "id": "blackrockfox.brf-speedometer-black",
+      "name": "BRF - SPEEDOMETER BLACK",
+      "author": "blackrockfox",
+      "description": "SPEEDOMETER - RPM - BATTERY",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.82"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-speedometer-black.mhd",
+      "sha256": "280b22eed290f6dabd06e44eb2a158824ce1e7b13a3079747e059d26216fa0fb",
+      "bytes": 36389,
+      "preview": "dashboards/previews/blackrockfox.brf-speedometer-black.png",
+      "previewSha256": "b57d57adbe56969ef64fa7ecd2e1cf2d7fb88be0aacdced3d7b3d741e4d17d0f"
+    },
+    {
+      "id": "blackrockfox.brf-speedometer-white",
+      "name": "BRF - SPEEDOMETER WHITE",
+      "author": "blackrockfox",
+      "description": "SPEEDOMETER - RPM - BATTERY",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.82"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-speedometer-white.mhd",
+      "sha256": "405f0e04274afd141a1a6322189bac602958044656905de2feaaa358b1a058fe",
+      "bytes": 36409,
+      "preview": "dashboards/previews/blackrockfox.brf-speedometer-white.png",
+      "previewSha256": "2e4be37ebda6e679522da10a2245e95a887b1bf0e24a004de5f0cb51b9cfd538"
     },
     {
       "id": "moto-hub-studio.pov-cinema",

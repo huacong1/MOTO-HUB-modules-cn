@@ -656,5 +656,26 @@
       "odo",
       "speed-limit"
     ]
+  },
+  "blackrockfox.brf-mandarini-dark": {
+    "kind": "touring"
+  },
+  "blackrockfox.brf-bloody-hell": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-main-dials-info-cyanide": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-speedometer-white": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-leather-tan": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-speedometer-black": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-leather-tan-yo-hide": {
+    "kind": "ride"
   }
 }
