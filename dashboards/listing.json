@@ -677,5 +677,23 @@
   },
   "blackrockfox.brf-leather-tan-yo-hide": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-spearmint-octa-loadsa-info": {
+    "kind": "touring"
+  },
+  "blackrockfox.brf-carboncino": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-deep-sage-forest": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-cream-dream": {
+    "kind": "touring"
+  },
+  "blackrockfox.brf-nautilus": {
+    "kind": "ride"
+  },
+  "bos-man.cun": {
+    "kind": "ride"
   }
 }
