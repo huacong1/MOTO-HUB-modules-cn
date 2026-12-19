@@ -2439,6 +2439,117 @@
       "previewSha256": "2bbe85cdcc05865b355c86afe8801bd51936b1d81e757ef8f9fa2702d0f90fb2"
     },
     {
+      "id": "blackrockfox.brf-blue-lcd-meaco-zambezi",
+      "name": "BRF - BLUE LCD - MEACO ZAMBEZI",
+      "author": "blackrockfox",
+      "description": "[SPEED] [REVS] [GEAR] [RANGE] [TIME] [TRIP] [WEATHER] [BATTERY] [MAP]\nInspired by a Dehumidifier",
+      "version": "2",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.arc",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-blue-lcd-meaco-zambezi.mhd",
+      "sha256": "29652ea72cd7a8e8f05b32a702da29dff3945f677dc99030cf056fa482783c50",
+      "bytes": 59933,
+      "preview": "dashboards/previews/blackrockfox.brf-blue-lcd-meaco-zambezi.png",
+      "previewSha256": "878755f0368b56c0c020a6815a5cf46d4305e58389edbbdd323107b9a4f5c5f4"
+    },
+    {
       "id": "blackrockfox.brf-carboncino",
       "name": "BRF - CARBONCINO",
       "author": "blackrockfox",
@@ -2775,6 +2886,117 @@
       "bytes": 67219,
       "preview": "dashboards/previews/blackrockfox.brf-deep-sage-forest.png",
       "previewSha256": "d7ef7e0cdfc9572d20571bb7dbe697f0fe7383f3a34e463921cd60645f9984ab"
+    },
+    {
+      "id": "blackrockfox.brf-green-lcd-space-invaders",
+      "name": "BRF - GREEN LCD - SPACE INVADERS",
+      "author": "blackrockfox",
+      "description": "[SPEED] [REVS] [GEAR] [RANGE] [TIME] [TRIP] [WEATHER] [BATTERY] [MAP] Inspired by Space Invaders Shoot em ups",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "maplibre",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.clock",
+        "decor.image",
+        "decor.rect",
+        "decor.text",
+        "map.maplibre",
+        "nav.maneuverArrow",
+        "signal.bar",
+        "signal.gear",
+        "signal.lamp",
+        "signal.text",
+        "signal.value",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-green-lcd-space-invaders.mhd",
+      "sha256": "d5f6a2e56de70c97890c5ddfc1f2d0a6e7173755e6a4430f489d928212e3d50b",
+      "bytes": 67959,
+      "preview": "dashboards/previews/blackrockfox.brf-green-lcd-space-invaders.png",
+      "previewSha256": "f89810a15017d46a90156f5d861075853b0c8b97b9fac8af7164326f8cc585cb"
     },
     {
       "id": "blackrockfox.brf-leather-tan",
@@ -3859,6 +4081,110 @@
       "bytes": 36409,
       "preview": "dashboards/previews/blackrockfox.brf-speedometer-white.png",
       "previewSha256": "2e4be37ebda6e679522da10a2245e95a887b1bf0e24a004de5f0cb51b9cfd538"
+    },
+    {
+      "id": "blackrockfox.brf-white-pearl",
+      "name": "BRF - WHITE PEARL",
+      "author": "blackrockfox",
+      "description": "OLD SCHOOL DASH \nSamsung Galaxy A52 6.5\" 1080 x 2400, 20:9",
+      "version": "1",
+      "kind": "ride",
+      "tags": [],
+      "featured": false,
+      "published": "2026-12-18",
+      "updated": "2026-12-18",
+      "engine": "obd",
+      "canvas": {
+        "width": 1280,
+        "height": 720
+      },
+      "layouts": [
+        {
+          "width": 1280,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1200,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 800,
+          "height": 384,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 768,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1920,
+          "height": 720,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1080,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1280,
+          "height": 800,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 1024,
+          "height": 600,
+          "orientation": "landscape",
+          "when": "landscape"
+        },
+        {
+          "width": 768,
+          "height": 1024,
+          "orientation": "portrait",
+          "when": "portrait"
+        },
+        {
+          "width": 1200,
+          "height": 1920,
+          "orientation": "portrait",
+          "when": "portrait"
+        }
+      ],
+      "orientations": [
+        "landscape",
+        "portrait"
+      ],
+      "requires": {
+        "obd": false,
+        "module": null,
+        "app": "0.1.92"
+      },
+      "usesObd": true,
+      "madeWith": "dash",
+      "elements": [
+        "container.panel",
+        "decor.rect",
+        "decor.text",
+        "signal.arc",
+        "signal.lamp",
+        "touch.button",
+        "touch.mediaCard"
+      ],
+      "path": "dashboards/files/blackrockfox.brf-white-pearl.mhd",
+      "sha256": "a3e051c58368135dc1f81e41cb1b0cc39eb36973e911abed0f67fdc4957bc9ef",
+      "bytes": 228002,
+      "preview": "dashboards/previews/blackrockfox.brf-white-pearl.png",
+      "previewSha256": "0d62cb28f71c5aee2db619f8bfba45cf48384c2755b022c2e8bac4fdb90eb707"
     },
     {
       "id": "moto-hub-studio.pov-cinema",
@@ -5641,12 +5967,12 @@
       "name": "MH GUI - ADV",
       "author": "Vincenzo",
       "description": "A classic style dashboard with multiple sub-dashes. It uses optional OBD data and Android apps. You need to configure the dashboard buttons for your own applications and actions. Enjoy!",
-      "version": "2",
+      "version": "3",
       "kind": "touring",
       "tags": [],
       "featured": false,
       "published": "2026-12-06",
-      "updated": "2026-12-07",
+      "updated": "2026-12-18",
       "engine": "maplibre",
       "canvas": {
         "width": 1280,
@@ -5721,7 +6047,7 @@
       "requires": {
         "obd": false,
         "module": null,
-        "app": "0.1.88"
+        "app": "0.1.87"
       },
       "usesObd": true,
       "madeWith": "dash",
@@ -5750,10 +6076,10 @@
         "widget.trip_metrics"
       ],
       "path": "dashboards/files/vincenzo.mh-gui-adv.mhd",
-      "sha256": "a695a4f981fc5524ddbedd1b4d83c324a7910b3b16576247ab5866538c14afd8",
-      "bytes": 140835,
+      "sha256": "d523f4f9223d5644aec6b353c6141b6ed279f2b4551f17f9f1ff77b673f49af0",
+      "bytes": 142003,
       "preview": "dashboards/previews/vincenzo.mh-gui-adv.png",
-      "previewSha256": "6e750d1b00b6496ff2693024fe787b40c8951bf5ad3f8049bd9f12c035795888"
+      "previewSha256": "e31d3b1199d45bdf816cdc163caf1dbc593cc000987206c51a73c310fe200c28"
     },
     {
       "id": "eduven97.midnight",
