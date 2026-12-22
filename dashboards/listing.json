@@ -429,7 +429,8 @@
       "apps",
       "map-app",
       "android-auto-style"
-    ]
+    ],
+    "featured": true
   },
   "moto-hub-studio.trail-deck": {
     "kind": "touring",
@@ -442,8 +443,7 @@
     ]
   },
   "vincenzo.mh-gui-classic": {
-    "kind": "ride",
-    "featured": true
+    "kind": "ride"
   },
   "vincenzo.comic": {
     "kind": "ride",
@@ -611,7 +611,8 @@
     "kind": "touring"
   },
   "vincenzo.mh-gui-adv": {
-    "kind": "touring"
+    "kind": "touring",
+    "featured": true
   },
   "vincenzo.vintage": {
     "kind": "touring"
