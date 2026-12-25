@@ -705,5 +705,23 @@
   },
   "blackrockfox.brf-white-pearl": {
     "kind": "ride"
+  },
+  "blackrockfox.brf-mint-strip-tease": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-carbon-lite": {
+    "kind": "ride"
+  },
+  "blackrockfox.brf-hoverfly-lite-bay6": {
+    "kind": "ride",
+    "tags": [
+      "time-trip-speed-revs-gea"
+    ]
+  },
+  "blackrockfox.brf-seagull-lite-bay6": {
+    "kind": "ride",
+    "tags": [
+      "time-trip-speed-revs-gea"
+    ]
   }
 }
